@@ -1,0 +1,206 @@
+Eyosi, [24/05/2025 17:17]
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="QuantumField - Software Development and Virtual Tours"
+    />
+    <title>QuantumField - Bringing into existence out of nothing</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="quantum.jpg" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <img src="quantum.jpg" alt="QuantumField Logo" class="logo" />
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>QuantumField</h1>
+        <p class="tagline">...Bringing into existence out of nothing...</p>
+        <p>
+          Empowering innovation through software development and immersive
+          virtual tours.
+        </p>
+        <a href="#portfolio" class="cta">Explore Our Work</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Us</h2>
+        <p>
+          QuantumField is a cutting-edge software development company
+          specializing in fintech, web and app development, ERP systems, and
+          immersive 360 virtual tours for hotels, real estate, and cities like
+          Addis Ababa. Our mission is to transform ideas into reality with
+          innovative technology.
+        </p>
+        <p>
+          <strong>QUIS UT DEUS?</strong> - Who is like God? We create with
+          passion and precision.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+          <div class="service-item">
+            <h3>Virtual Tours</h3>
+            <p>
+              Immersive 360 tours for hotels, real estate, and city-wide
+              projects using tools like Matterport.
+            </p>
+          </div>
+          <div class="service-item">
+            <h3>Fintech Solutions</h3>
+            <p>
+              Secure and scalable financial technology platforms for modern
+              businesses.
+            </p>
+          </div>
+          <div class="service-item">
+            <h3>Web & App Development</h3>
+            <p>Custom websites and mobile apps tailored to your needs.</p>
+          </div>
+          <div class="service-item">
+            <h3>ERP Development</h3>
+            <p>
+              Comprehensive enterprise resource planning systems to streamline
+              operations.
+            </p>
+          </div>
+          <div class="service-item">
+            <h3>Market Access Portals</h3>
+            <p>Platforms to connect businesses with global markets.</p>
+          </div>
+          <div class="service-item">
+            <h3>System Development</h3>
+            <p>Bespoke software systems for unique business challenges.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h2>Portfolio</h2>
+        <p>Experience our virtual tours and projects.</p>
+        <div class="carousel">
+          <div class="carousel-item active">
+            <h3>Addis Ababa 360 Tour</h3>
+            <!-- Placeholder Matterport Embed -->
+            <iframe
+              src="https://my.matterport.com/show/?m=your-tour-id"
+              width="100%"
+              height="400"
+              frameborder="0"
+              allow="autoplay; fullscreen"
+              allowfullscreen
+            ></iframe>
+            <p>
+              A city-wide virtual tour showcasing the beauty of Addis Ababa.
+            </p>
+          </div>
+          <div class="carousel-item">
+            <h3>Hotel Virtual Tour</h3>
+            <img
+              src="hotel-tour.jpg"
+              alt="Hotel Virtual Tour"
+              class="placeholder-img"
+            />
+            <p>Explore luxurious hotels with immersive 360 experiences.</p>
+          </div>
+          <div class="carousel-item">
+            <h3>Real Estate Showcase</h3>
+            <img
+              src="real-estate.jpg"
+              alt="Real Estate Tour"
+              class="placeholder-img"
+            />
+            <p>Interactive tours for premium properties.</p>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button onclick="prevSlide()">Previous</button>
+          <button onclick="nextSlide()">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section">
+      <div class="container">
+        <h2>Blog</h2>
+        <p>
+          Stay updated with our latest insights on virtual tours and software
+          development.
+        </p>
+        <div class="blog-grid">
+          <div class="blog-item">
+            <h3>The Future of Virtual Tours</h3>
+            <p>
+              Discover how 360 tours are transforming real estate and tourism.
+            </p>
+            <a href="#">Read More</a>
+          </div>
+          <div class="blog-item">
+            <h3>Fintech Trends in 2025</h3>
+            <p>Explore the latest advancements in financial technology.</p>
+            <a href="#">Read More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p>Ready to bring your ideas to life? Get in touch!</p>
+        <form id="contact-form">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 QuantumField. All rights reserved.</p>
+        <p>QUIS UT DEUS? | Bringing into existence out of nothing</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
